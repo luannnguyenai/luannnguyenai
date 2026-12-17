@@ -1,13 +1,15 @@
 ## 👨‍💻 About Me
 
-Hi there! I’m **Luan Le Minh Nguyen**, an early-career AI researcher focus on exploring how deep learning can transform **medical imaging**.
+Hi there! I’m **Luan Le Minh Nguyen**, an early-career AI researcher and R&D engineer working on **clinical AI**: LLM agents, information extraction, retrieval over knowledge graphs, and **medical imaging**.
 
 After transitioning from a business background, I’ve been deeply involved in **AI Research for clinical applications**,  
 currently learning at **AI Vietnam** and working as an R&D AI Engineer at **TRIVITAAI**.
 
-🎯 Goal: Bridging AI research and real-world medical impact, building AI systems that can **understand medical images** and **support clinical diagnosis**  through deep learning and multimodal understanding.
+🎯 Goal: Bridging AI research and real-world medical impact, building AI systems that can **understand medical images and clinical text** and **support clinical diagnosis** with answers that can be traced to their evidence.
 
 💡 **Research Interests**
+- LLM Agents, Information Extraction and Entity Linking  
+- Retrieval, RAG and Knowledge Graphs  
 - Computer Vision in Healthcare (Segmentation, VQA, Image Classification)  
 - Domain Adaptation & Representation Learning  
 - Vision-Language Models and Multimodal Learning  
